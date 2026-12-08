@@ -12,6 +12,22 @@
  ],
  "items": [
   {
+   "id": "mxemx8p4g81c",
+   "attrs": {},
+   "name": "Armoire Rayan",
+   "cat": "Armoire",
+   "price": "399",
+   "photos": [
+    "images/mxemw231r48v.jpg",
+    "images/mxemw27sldh5.jpg",
+    "images/mxemw2mcv49g.jpg",
+    "images/mxemw2ynnz0p.jpg",
+    "images/mxemw388xoce.jpg"
+   ],
+   "img": "images/mxemw231r48v.jpg",
+   "desc": "ARMOIRE RAYAN EFFET NOYER 3 PORTES BEIGE 120x57x193cm"
+  },
+  {
    "id": "mxemp3svmi7o",
    "attrs": {},
    "name": "Fauteil perle",
