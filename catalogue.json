@@ -11,6 +11,21 @@
  ],
  "items": [
   {
+   "id": "mxemp3svmi7o",
+   "attrs": {},
+   "name": "Fauteil perle",
+   "cat": "Canapés",
+   "price": "349",
+   "photos": [
+    "images/mxemo1ftsqzq.jpg",
+    "images/mxemo1ngzvqi.jpg",
+    "images/mxemo1rtypr0.jpg",
+    "images/mxemo1v6y912.jpg"
+   ],
+   "img": "images/mxemo1ftsqzq.jpg",
+   "desc": "FAUTEUIL PERLE PIVOTANT EN CRMEONA BEIGE + POUF REPOSE PIED"
+  },
+  {
    "id": "mx0gjp8bodwh",
    "attrs": {},
    "name": "Canape d'angle cosmo",
