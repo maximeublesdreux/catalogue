@@ -12,6 +12,20 @@
  ],
  "items": [
   {
+   "id": "mxhm3vxv0h4s",
+   "attrs": {},
+   "name": "Lit sreem",
+   "cat": "Lits",
+   "price": "299",
+   "photos": [
+    "images/mxhm2r6rzdp6.jpg",
+    "images/mxhm2rcf2c8h.jpg",
+    "images/mxhm2rh85jcq.jpg"
+   ],
+   "img": "images/mxhm2r6rzdp6.jpg",
+   "desc": "PACK SREEM 140x190cm"
+  },
+  {
    "id": "mxhlni3i3gtx",
    "attrs": {},
    "name": "Chaise baguette",
