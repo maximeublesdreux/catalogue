@@ -12,6 +12,20 @@
  ],
  "items": [
   {
+   "id": "mxhm9dtrs6ct",
+   "attrs": {},
+   "name": "Lit snada",
+   "cat": "Lits",
+   "price": "259",
+   "photos": [
+    "images/mxhm93rv1u63.jpg",
+    "images/mxhm93z7lm9e.jpg",
+    "images/mxhm944my1e5.jpg"
+   ],
+   "img": "images/mxhm93rv1u63.jpg",
+   "desc": "PACK SNADA 90x190cm"
+  },
+  {
    "id": "mxhm7hu7ftu6",
    "attrs": {},
    "name": "Lit sluna",
