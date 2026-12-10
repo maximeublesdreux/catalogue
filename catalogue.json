@@ -12,6 +12,20 @@
  ],
  "items": [
   {
+   "id": "mxhm7hu7ftu6",
+   "attrs": {},
+   "name": "Lit sluna",
+   "cat": "Lits",
+   "price": "299",
+   "photos": [
+    "images/mxhm6ywpvaix.jpg",
+    "images/mxhm6z43tyvc.jpg",
+    "images/mxhm6z8qefkg.jpg"
+   ],
+   "img": "images/mxhm6ywpvaix.jpg",
+   "desc": "PACK SLUNA 90x190cm"
+  },
+  {
    "id": "mxhm3vxv0h4s",
    "attrs": {},
    "name": "Lit sreem",
