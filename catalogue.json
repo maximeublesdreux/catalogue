@@ -11,6 +11,20 @@
  ],
  "items": [
   {
+   "id": "mxhofcn8qgn1",
+   "attrs": {},
+   "name": "Buffet séphia",
+   "cat": "Canapés",
+   "price": "469",
+   "photos": [
+    "images/mxhodqoc3tsi.jpg",
+    "images/mxhodqroi3wo.jpg",
+    "images/mxhodqvwii15.jpg"
+   ],
+   "img": "images/mxhodqoc3tsi.jpg",
+   "desc": "BUFFET SÉPIA HÊTRE TRAVERTIN 170cm\nL:170cm P:40cm H:97cm\nPlateau céramique"
+  },
+  {
    "id": "mxho9w32ld24",
    "attrs": {},
    "name": "MTV séphia",
