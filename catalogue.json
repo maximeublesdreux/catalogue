@@ -12,6 +12,22 @@
  ],
  "items": [
   {
+   "id": "mxhlhy1kc2q6",
+   "attrs": {},
+   "name": "Table a manger Lilia",
+   "cat": "Tables",
+   "price": "469",
+   "photos": [
+    "images/mxhlep3myrhr.jpg",
+    "images/mxhlepoerxip.jpg",
+    "images/mxhleqbhtfsn.jpg",
+    "images/mxhleqers0ss.jpg",
+    "images/mxhleqi0xtv9.jpg"
+   ],
+   "img": "images/mxhlep3myrhr.jpg",
+   "desc": "TABLE A MANGER LILIA PLATEAU CERAMIQUE SHAKESPEARE GRIS PIÉTEMENT BIMATIÈRE EFFET NOYER ET INOX CHROMÉ 180x90x75CM"
+  },
+  {
    "id": "mxemx8p4g81c",
    "attrs": {},
    "name": "Armoire Rayan",
