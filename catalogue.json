@@ -12,6 +12,23 @@
  ],
  "items": [
   {
+   "id": "mxhlnik0v3my",
+   "attrs": {},
+   "name": "Chaise baguette",
+   "cat": "Chaises",
+   "price": "99",
+   "photos": [
+    "images/mxhlm9blqe1h.jpg",
+    "images/mxhlm9fdkj1j.jpg",
+    "images/mxhlma2f61rd.jpg",
+    "images/mxhlmb4pwor4.jpg",
+    "images/mxhlmck0evpg.jpg",
+    "images/mxhlmcpw86tl.jpg"
+   ],
+   "img": "images/mxhlm9blqe1h.jpg",
+   "desc": "CHAISE BAGUETTE PIEDS EFFET NOYER ASSISES TISSAGE TOILE BEIGE"
+  },
+  {
    "id": "mxhlni3i3gtx",
    "attrs": {},
    "name": "Chaise baguette",
