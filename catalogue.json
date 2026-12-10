@@ -12,6 +12,20 @@
  ],
  "items": [
   {
+   "id": "mxhmceagabqq",
+   "attrs": {},
+   "name": "Lit snada",
+   "cat": "Lits",
+   "price": "299",
+   "photos": [
+    "images/mxhmc1spot19.jpg",
+    "images/mxhmc1z1d9ix.jpg",
+    "images/mxhmc23po4ys.jpg"
+   ],
+   "img": "images/mxhmc1spot19.jpg",
+   "desc": "PACK SNADA 140x190cm"
+  },
+  {
    "id": "mxhm9dtrs6ct",
    "attrs": {},
    "name": "Lit snada",
