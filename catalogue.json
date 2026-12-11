@@ -12,6 +12,21 @@
  ],
  "items": [
   {
+   "id": "mxj26npjk197",
+   "attrs": {},
+   "name": "Table Manon",
+   "cat": "Canapés",
+   "price": "329",
+   "photos": [
+    "images/mxj25yysrvkk.jpg",
+    "images/mxj25z9cbwhh.jpg",
+    "images/mxj25zk7ov9c.jpg"
+   ],
+   "img": "images/mxj25yysrvkk.jpg",
+   "oldPrice": "409",
+   "desc": "TABLE REPAS MANON PIED METAL NOIR PLATEAU CERAMIQUE MARBRE BLANC 200x90cm"
+  },
+  {
    "id": "mxj1zc9qijp6",
    "attrs": {},
    "name": "Table Xavier",
