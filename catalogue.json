@@ -12,6 +12,21 @@
  ],
  "items": [
   {
+   "id": "mxj1zc9qijp6",
+   "attrs": {},
+   "name": "Table Xavier",
+   "cat": "Tables",
+   "price": "299",
+   "photos": [
+    "images/mxj1x61gpv3l.jpg",
+    "images/mxj1x6j2dwab.jpg",
+    "images/mxj1x74wdpj1.jpg",
+    "images/mxj1x7caaafs.jpg"
+   ],
+   "img": "images/mxj1x61gpv3l.jpg",
+   "desc": "TABLE A MANGER XAVIER PLATEAU MDF EFFET BOIS NOYER PIED METAL EFFET NOYER 180x90x75cm"
+  },
+  {
    "id": "mxhofcn8qgn1",
    "attrs": {},
    "name": "Buffet séphia",
